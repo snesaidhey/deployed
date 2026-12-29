@@ -1,0 +1,508 @@
+{
+  "case": {
+    "customer": "Ostrel Libraries",
+    "products": [
+      "Quillwatch"
+    ],
+    "masked": false,
+    "mask_terms": []
+  },
+  "facts": [
+    {
+      "id": "branches",
+      "slot": "glance.profile",
+      "kind": "technical",
+      "field": "Branches",
+      "value": "14",
+      "unit": "branch libraries",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "Ostrel Libraries runs 14 branch libraries from one head office."
+      }
+    },
+    {
+      "id": "servers",
+      "slot": "glance.profile",
+      "kind": "technical",
+      "field": "Windows servers",
+      "value": "62",
+      "unit": "Windows servers",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "Quillwatch collects logs from 62 Windows servers and 28 network switches."
+      }
+    },
+    {
+      "id": "switches",
+      "slot": "glance.profile",
+      "kind": "technical",
+      "field": "Network switches",
+      "value": "28",
+      "unit": "network switches",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "Quillwatch collects logs from 62 Windows servers and 28 network switches."
+      }
+    },
+    {
+      "id": "cores",
+      "slot": "arch.components",
+      "kind": "technical",
+      "field": "Central server processor",
+      "value": "8",
+      "unit": "CPU cores",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "The central server has 8 CPU cores, 32 GB of memory and 2 TB of disk."
+      }
+    },
+    {
+      "id": "os",
+      "slot": "arch.components",
+      "kind": "technical",
+      "field": "Central server operating system",
+      "value": "Windows Server 2022",
+      "unit": "",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "The central server runs Windows Server 2022 in the head office server room."
+      }
+    },
+    {
+      "id": "standby",
+      "slot": "arch.ha_dr",
+      "kind": "technical",
+      "field": "Standby server",
+      "value": "no standby server",
+      "unit": "",
+      "status": "not_applicable",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "There is no standby server."
+      }
+    },
+    {
+      "id": "backup",
+      "slot": "arch.ha_dr",
+      "kind": "technical",
+      "field": "Database backup",
+      "value": "backed up every night",
+      "unit": "",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "The database is backed up every night to the head office NAS."
+      }
+    },
+    {
+      "id": "port",
+      "slot": "arch.network",
+      "kind": "technical",
+      "field": "Collector port",
+      "value": "8443",
+      "unit": "TCP",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "Each branch has one collector that forwards logs to the central server over TCP 8443."
+      }
+    },
+    {
+      "id": "account",
+      "slot": "arch.auth_flow",
+      "kind": "technical",
+      "field": "Collector account",
+      "value": "read-only service account",
+      "unit": "",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "Collectors read Windows event logs with a read-only service account."
+      }
+    },
+    {
+      "id": "old_logs",
+      "slot": "start.context",
+      "kind": "technical",
+      "field": "Previous retention",
+      "value": "7",
+      "unit": "days",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "Each server used to keep its own logs for 7 days, and the auditor asked for 365 days."
+      }
+    },
+    {
+      "id": "audit",
+      "slot": "start.context",
+      "kind": "technical",
+      "field": "Retention the auditor asked for",
+      "value": "365",
+      "unit": "days",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "Each server used to keep its own logs for 7 days, and the auditor asked for 365 days."
+      }
+    },
+    {
+      "id": "memory",
+      "slot": "sizing.hardware",
+      "kind": "technical",
+      "field": "Central server memory",
+      "value": "32",
+      "unit": "GB",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "The central server has 8 CPU cores, 32 GB of memory and 2 TB of disk."
+      }
+    },
+    {
+      "id": "disk",
+      "slot": "sizing.hardware",
+      "kind": "technical",
+      "field": "Central server disk",
+      "value": "2",
+      "unit": "TB",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "The central server has 8 CPU cores, 32 GB of memory and 2 TB of disk."
+      }
+    },
+    {
+      "id": "collectors",
+      "slot": "decisions",
+      "kind": "technical",
+      "field": "Collector placement",
+      "value": "A collector was placed in each branch",
+      "unit": "",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "A collector was placed in each branch instead of sending logs directly to head office, because branch links drop during the day and a collector stores logs until the link returns."
+      },
+      "reason": "Branch links drop during the day, and a collector stores logs until the link returns.",
+      "reason_source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "A collector was placed in each branch instead of sending logs directly to head office, because branch links drop during the day and a collector stores logs until the link returns."
+      }
+    },
+    {
+      "id": "retention",
+      "slot": "decisions",
+      "kind": "technical",
+      "field": "Archived logs",
+      "value": "365",
+      "unit": "days",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "Logs are searchable for 90 days, and archived for 365 days to meet the auditor's requirement."
+      },
+      "reason": "To meet the auditor's requirement.",
+      "reason_source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "Logs are searchable for 90 days, and archived for 365 days to meet the auditor's requirement."
+      }
+    },
+    {
+      "id": "order",
+      "slot": "rollout",
+      "kind": "technical",
+      "field": "Order of installation",
+      "value": "head office first, then at two pilot branches",
+      "unit": "",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "Collectors were installed at head office first, then at two pilot branches, then at the remaining branches."
+      }
+    },
+    {
+      "id": "p_clock",
+      "slot": "problems",
+      "kind": "technical",
+      "field": "Millgate times",
+      "value": "one hour behind head office",
+      "unit": "",
+      "status": "confirmed",
+      "source": {
+        "doc": "ticket-clock.txt",
+        "locator": "report",
+        "quote": "Logs from the Millgate branch arrived with times one hour behind head office."
+      },
+      "cause": "The Millgate collector was set to UTC while the central server used local time.",
+      "cause_source": {
+        "doc": "ticket-clock.txt",
+        "locator": "report",
+        "quote": "The Millgate collector was set to UTC while the central server used local time."
+      },
+      "fix": "The collector time zone was changed to match the central server.",
+      "fix_source": {
+        "doc": "ticket-clock.txt",
+        "locator": "report",
+        "quote": "The collector time zone was changed to match the central server, and new logs now show the correct time."
+      }
+    },
+    {
+      "id": "p_gaps",
+      "slot": "problems",
+      "kind": "technical",
+      "field": "Fernside gaps",
+      "value": "stopped arriving every afternoon",
+      "unit": "",
+      "status": "confirmed",
+      "source": {
+        "doc": "ticket-gaps.txt",
+        "locator": "report",
+        "quote": "Logs from the Fernside branch stopped arriving every afternoon."
+      },
+      "cause": "Possibly the branch firewall closing idle connections.",
+      "cause_status": "suspected",
+      "cause_source": {
+        "doc": "ticket-gaps.txt",
+        "locator": "report",
+        "quote": "The cause could be the branch firewall closing idle connections, but the firewall log was not available."
+      },
+      "fix": "The collector keep-alive was set to 60 seconds.",
+      "fix_source": {
+        "doc": "ticket-gaps.txt",
+        "locator": "report",
+        "quote": "The collector keep-alive was set to 60 seconds, and logs have arrived without a break since."
+      }
+    },
+    {
+      "id": "more_memory",
+      "slot": "sizing.hardware",
+      "kind": "technical",
+      "field": "Central server memory increase",
+      "value": "64",
+      "unit": "GB",
+      "status": "requested",
+      "source": {
+        "doc": "ticket-memory.txt",
+        "locator": "report",
+        "quote": "We need to increase memory on the central server to 64 GB before the summer reading programme."
+      },
+      "ask": "onboarding engineer"
+    },
+    {
+      "id": "pd_port",
+      "slot": "product",
+      "kind": "product",
+      "field": "Default collector port",
+      "value": "8443",
+      "unit": "TCP",
+      "status": "confirmed",
+      "source": {
+        "doc": "product-docs.txt",
+        "locator": "report",
+        "quote": "Collectors send logs to the central server on TCP 8443 by default."
+      }
+    },
+    {
+      "id": "pd_clock",
+      "slot": "product",
+      "kind": "product",
+      "field": "Collector time stamps",
+      "value": "its own system time zone",
+      "unit": "",
+      "status": "confirmed",
+      "source": {
+        "doc": "product-docs.txt",
+        "locator": "report",
+        "quote": "A collector stamps each log with its own system time zone."
+      }
+    },
+    {
+      "id": "price",
+      "slot": "internal",
+      "kind": "commercial",
+      "field": "Licence cost",
+      "value": "4,200",
+      "unit": "pounds a year",
+      "status": "confirmed",
+      "source": {
+        "doc": "account-notes.txt",
+        "locator": "report",
+        "quote": "The licence costs 4,200 pounds a year."
+      }
+    },
+    {
+      "id": "contact",
+      "slot": "internal",
+      "kind": "personal",
+      "field": "Contact",
+      "value": "Mara Ellison",
+      "unit": "",
+      "status": "confirmed",
+      "source": {
+        "doc": "account-notes.txt",
+        "locator": "report",
+        "quote": "The main contact is Mara Ellison, IT manager."
+      }
+    },
+    {
+      "id": "moved",
+      "slot": "internal",
+      "kind": "delivery",
+      "field": "Pilot session",
+      "value": "moved from Tuesday to Thursday",
+      "unit": "",
+      "status": "confirmed",
+      "source": {
+        "doc": "account-notes.txt",
+        "locator": "report",
+        "quote": "The pilot session moved from Tuesday to Thursday."
+      }
+    },
+    {
+      "id": "eps",
+      "slot": "sizing.load",
+      "kind": "technical",
+      "field": "Events per second",
+      "value": "",
+      "unit": "",
+      "status": "missing",
+      "searched": [
+        "implementation report",
+        "support tickets",
+        "account notes"
+      ],
+      "ask": "onboarding engineer",
+      "enriches": "Shows what load the server was sized for"
+    },
+    {
+      "id": "effort",
+      "slot": "running",
+      "kind": "technical",
+      "field": "Weekly effort to run it",
+      "value": "",
+      "unit": "",
+      "status": "missing",
+      "searched": [
+        "implementation report",
+        "support tickets",
+        "account notes"
+      ],
+      "ask": "customer",
+      "enriches": "Tells a prospect what staffing the design needs"
+    },
+    {
+      "id": "before_after",
+      "slot": "results",
+      "kind": "technical",
+      "field": "A before-and-after measure",
+      "value": "",
+      "unit": "",
+      "status": "missing",
+      "searched": [
+        "implementation report",
+        "support tickets",
+        "account notes"
+      ],
+      "ask": "customer",
+      "enriches": "Shows what changed, in a figure"
+    },
+    {
+      "id": "search",
+      "slot": "glance.profile",
+      "kind": "technical",
+      "field": "Searchable logs",
+      "value": "90",
+      "unit": "days",
+      "status": "confirmed",
+      "source": {
+        "doc": "implementation-report.txt",
+        "locator": "report",
+        "quote": "Logs are searchable for 90 days, and archived for 365 days to meet the auditor's requirement."
+      }
+    }
+  ],
+  "derived": [
+    {
+      "id": "d_clock",
+      "slot": "limits",
+      "from": [
+        "pd_clock",
+        "p_clock"
+      ],
+      "text": "Set every collector to the same time zone as the central server before it sends logs, because a collector stamps each log with its own system time zone."
+    },
+    {
+      "id": "d_links",
+      "slot": "limits",
+      "from": [
+        "collectors"
+      ],
+      "text": "One collector per site suits sites whose links drop, because the collector stores logs until the link returns."
+    }
+  ],
+  "diagram": {
+    "items": [
+      {
+        "id": "sources",
+        "title": "Branch servers and switches",
+        "sub": "14 branches"
+      },
+      {
+        "id": "collector",
+        "title": "Branch collector",
+        "sub": "stores logs when the link drops"
+      },
+      {
+        "id": "central",
+        "title": "Central server",
+        "sub": "8 CPU cores, 32 GB memory"
+      },
+      {
+        "id": "nas",
+        "title": "Head office NAS",
+        "sub": "nightly database backup"
+      }
+    ],
+    "edges": [
+      {
+        "from": "sources",
+        "to": "collector",
+        "label": "logs"
+      },
+      {
+        "from": "collector",
+        "to": "central",
+        "label": "TCP 8443"
+      },
+      {
+        "from": "central",
+        "to": "nas",
+        "label": "backup"
+      }
+    ]
+  }
+}

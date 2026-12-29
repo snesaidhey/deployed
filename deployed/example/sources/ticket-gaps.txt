@@ -1,0 +1,5 @@
+Source: Support ticket, missing logs from Fernside, opened 2025-04-15 (invented example)
+
+[2025-04-15] Logs from the Fernside branch stopped arriving every afternoon.
+[2025-04-16] The cause could be the branch firewall closing idle connections, but the firewall log was not available.
+[2025-04-23] The collector keep-alive was set to 60 seconds, and logs have arrived without a break since.

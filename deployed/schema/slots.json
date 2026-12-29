@@ -1,0 +1,189 @@
+{
+  "_about": "The fixed skeleton. Both scripts read this file, so headings, slots and the minimum a prospect needs (floor) are defined in one place. Parts appear in the draft as '## <heading>' in this order, slots as '### <heading>'. A part or slot with nothing in it is left out.",
+  "parts": [
+    {
+      "heading": "Summary",
+      "level": "minimum",
+      "summary": true,
+      "slots": [
+        {
+          "id": "glance.profile",
+          "heading": null,
+          "level": "minimum"
+        }
+      ]
+    },
+    {
+      "heading": "Architecture",
+      "level": "minimum",
+      "slots": [
+        {
+          "id": "arch.components",
+          "heading": "Components",
+          "level": "minimum"
+        },
+        {
+          "id": "arch.ha_dr",
+          "heading": "High availability and disaster recovery",
+          "level": "minimum"
+        },
+        {
+          "id": "arch.network",
+          "heading": "Network placement and ports",
+          "level": "minimum"
+        },
+        {
+          "id": "arch.auth_flow",
+          "heading": "Authentication and data flow",
+          "level": "minimum"
+        }
+      ]
+    },
+    {
+      "heading": "Starting point and requirements",
+      "level": "minimum",
+      "slots": [
+        {
+          "id": "start.context",
+          "heading": null,
+          "level": "minimum"
+        }
+      ]
+    },
+    {
+      "heading": "Sizing",
+      "level": "minimum",
+      "slots": [
+        {
+          "id": "sizing.hardware",
+          "heading": "Hardware",
+          "level": "minimum"
+        },
+        {
+          "id": "sizing.load",
+          "heading": "Load basis",
+          "level": "full"
+        }
+      ]
+    },
+    {
+      "heading": "Decisions and configuration",
+      "level": "minimum",
+      "slots": [
+        {
+          "id": "decisions",
+          "heading": null,
+          "level": "minimum"
+        }
+      ]
+    },
+    {
+      "heading": "Rollout",
+      "level": "minimum",
+      "slots": [
+        {
+          "id": "rollout",
+          "heading": null,
+          "level": "minimum"
+        }
+      ]
+    },
+    {
+      "heading": "Problems met and how they were solved",
+      "level": "minimum",
+      "slots": [
+        {
+          "id": "problems",
+          "heading": null,
+          "level": "minimum"
+        }
+      ]
+    },
+    {
+      "heading": "Running it",
+      "level": "full",
+      "slots": [
+        {
+          "id": "running",
+          "heading": null,
+          "level": "full"
+        }
+      ]
+    },
+    {
+      "heading": "Results",
+      "level": "full",
+      "slots": [
+        {
+          "id": "results",
+          "heading": null,
+          "level": "full"
+        }
+      ]
+    },
+    {
+      "heading": "Where this design fits",
+      "level": "minimum",
+      "slots": [
+        {
+          "id": "limits",
+          "heading": null,
+          "level": "minimum"
+        }
+      ]
+    },
+    {
+      "heading": "Related documents",
+      "level": "minimum",
+      "exempt": true,
+      "slots": [
+        {
+          "id": "related",
+          "heading": null,
+          "level": "minimum"
+        }
+      ]
+    },
+    {
+      "heading": "Sources",
+      "level": "minimum",
+      "exempt": true,
+      "slots": [
+        {
+          "id": "provenance",
+          "heading": null,
+          "level": "minimum"
+        }
+      ]
+    }
+  ],
+  "floor": [
+    {
+      "slot": "glance.profile",
+      "needs": "unit",
+      "why": "scale figures with units"
+    },
+    {
+      "slot": "arch.components",
+      "needs": "unit",
+      "why": "architecture with component specifications (a figure with a unit, not only a name)"
+    },
+    {
+      "slot": "decisions",
+      "needs": "reason",
+      "why": "at least one decision with its reason"
+    },
+    {
+      "slot": "problems",
+      "needs": "cause_and_fix",
+      "why": "at least one problem with its cause and fix"
+    }
+  ],
+  "markers": {
+    "not_applicable": "Not part of this deployment"
+  },
+  "labels": {
+    "pass": "Has the minimum a prospect needs. A person still decides whether to send it",
+    "fail": "Not ready to send to prospects yet"
+  }
+}

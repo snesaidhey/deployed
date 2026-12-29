@@ -1,0 +1,4 @@
+Source: Quillwatch documentation, collectors page (invented example)
+
+Collectors send logs to the central server on TCP 8443 by default.
+A collector stamps each log with its own system time zone.

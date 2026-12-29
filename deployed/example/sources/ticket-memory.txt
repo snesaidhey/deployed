@@ -1,0 +1,3 @@
+Source: Support ticket, central server memory, opened 2025-05-06 (invented example)
+
+[2025-05-06] We need to increase memory on the central server to 64 GB before the summer reading programme.

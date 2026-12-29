@@ -1,0 +1,5 @@
+Source: Support ticket, wrong times from Millgate, opened 2025-04-08 (invented example)
+
+[2025-04-08] Logs from the Millgate branch arrived with times one hour behind head office.
+[2025-04-08] The Millgate collector was set to UTC while the central server used local time.
+[2025-04-09] The collector time zone was changed to match the central server, and new logs now show the correct time.

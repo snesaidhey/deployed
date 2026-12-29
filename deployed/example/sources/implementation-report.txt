@@ -1,0 +1,14 @@
+Source: Implementation report, Quillwatch at Ostrel Libraries, 2025-04-02 (invented example)
+
+[2025-04-02] Ostrel Libraries runs 14 branch libraries from one head office.
+[2025-04-02] Quillwatch collects logs from 62 Windows servers and 28 network switches.
+[2025-04-02] The central server has 8 CPU cores, 32 GB of memory and 2 TB of disk.
+[2025-04-02] The central server runs Windows Server 2022 in the head office server room.
+[2025-04-02] Each branch has one collector that forwards logs to the central server over TCP 8443.
+[2025-04-02] Collectors read Windows event logs with a read-only service account.
+[2025-04-02] There is no standby server.
+[2025-04-02] The database is backed up every night to the head office NAS.
+[2025-04-02] Each server used to keep its own logs for 7 days, and the auditor asked for 365 days.
+[2025-04-02] A collector was placed in each branch instead of sending logs directly to head office, because branch links drop during the day and a collector stores logs until the link returns.
+[2025-04-02] Logs are searchable for 90 days, and archived for 365 days to meet the auditor's requirement.
+[2025-04-02] Collectors were installed at head office first, then at two pilot branches, then at the remaining branches.
