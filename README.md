@@ -57,7 +57,7 @@ Claude does the reading and writing. Scripts do the checking.
 For Claude Code:
 
 ```
-git clone https://github.com/snehow/deployed
+git clone https://github.com/snesaidhey/deployed
 mkdir -p ~/.claude/skills
 cp -r deployed/deployed ~/.claude/skills/
 ```
@@ -80,3 +80,7 @@ The scripts need Python 3 and nothing else, and they don't go online. `python3 d
 - Claude reads the records, so check you're allowed to share them with it.
 
 Have someone who knows the deployment read it before it goes out.
+
+---
+
+[![By Sneha, with AI](docs/sign.svg)](https://github.com/snesaidhey)
